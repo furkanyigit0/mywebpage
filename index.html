@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WendoJ — Anti-Gravity Portfolio</title>
+  <meta name="description"
+    content="Full-stack developer portfolio with immersive anti-gravity data-stream experience" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="logo">Furkan</div>
+    <ul class="nav-links">
+      <li><a href="#hero" class="active">home</a></li>
+      <li><a href="#projects">projects</a></li>
+      <li><a href="#journey">experience</a></li>
+      <li><a href="#contact">contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- GLOBAL PARTICLE CANVAS -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-content">
+      <div class="tech-badges">
+        <span class="badge">DevOps & AI</span>
+        <span class="badge">Part-Time Fullstack Developer</span>
+
+      </div>
+      <h1 class="hero-title">Hello, I'm <br /><span class="accent">Furkan.</span></h1>
+      <p class="hero-sub">A dedicated DevOps & AI Engineer and part-time Full-Stack Developer passionate about building
+        intelligent, scalable systems. I combine robust infrastructure practices with end-to-end web development to
+        craft unique digital experiences.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-primary">Get in touch <span>›</span></a>
+        <a href="#journey" class="btn-ghost">Learn more</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <canvas id="retroCanvas"></canvas>
+      <div class="retro-glow"></div>
+    </div>
+  </section>
+
+  <!-- JOURNEY IN CODE -->
+  <section id="journey">
+    <div class="section-header">
+      <span class="section-tag">// experience</span>
+      <h2 class="section-title">JOURNEY IN <span class="accent">CODE</span></h2>
+      <p class="section-sub">Milestones caught in different anti-gravity zones</p>
+    </div>
+    <div class="journey-grid" id="journeyGrid">
+      <div class="milestone-card" data-depth="0.3">
+        <div class="card-corner tl"></div>
+        <div class="card-corner tr"></div>
+        <div class="card-corner bl"></div>
+        <div class="card-corner br"></div>
+        <div class="milestone-icon">⬡</div>
+        <div class="milestone-year">2024</div>
+        <h3 class="milestone-title">Front-end Architect</h3>
+        <p class="milestone-desc">Designed scalable component systems powering 1M+ daily users across distributed
+          platforms.</p>
+        <div class="milestone-tags"><span>React</span><span>Next.js</span><span>WebGL</span></div>
+      </div>
+      <div class="milestone-card" data-depth="0.5">
+        <div class="card-corner tl"></div>
+        <div class="card-corner tr"></div>
+        <div class="card-corner bl"></div>
+        <div class="card-corner br"></div>
+        <div class="milestone-icon">◈</div>
+        <div class="milestone-year">2023</div>
+        <h3 class="milestone-title">Scalable APIs</h3>
+        <p class="milestone-desc">Engineered high-throughput REST & GraphQL APIs handling 50K req/s with sub-10ms
+          latency.</p>
+        <div class="milestone-tags"><span>Node.js</span><span>GraphQL</span><span>Redis</span></div>
+      </div>
+      <div class="milestone-card" data-depth="0.2">
+        <div class="card-corner tl"></div>
+        <div class="card-corner tr"></div>
+        <div class="card-corner bl"></div>
+        <div class="card-corner br"></div>
+        <div class="milestone-icon">▣</div>
+        <div class="milestone-year">2022</div>
+        <h3 class="milestone-title">Blockchain Pioneer</h3>
+        <p class="milestone-desc">Deployed 12 smart contracts on Ethereum & Solana, processing $4M+ in on-chain
+          transactions.</p>
+        <div class="milestone-tags"><span>Solidity</span><span>Rust</span><span>Web3</span></div>
+      </div>
+      <div class="milestone-card" data-depth="0.6">
+        <div class="card-corner tl"></div>
+        <div class="card-corner tr"></div>
+        <div class="card-corner bl"></div>
+        <div class="card-corner br"></div>
+        <div class="milestone-icon">⬟</div>
+        <div class="milestone-year">2021</div>
+        <h3 class="milestone-title">AI Integration</h3>
+        <p class="milestone-desc">Integrated LLMs and ML pipelines into production apps, reducing ops cost by 40%.</p>
+        <div class="milestone-tags"><span>Python</span><span>TensorFlow</span><span>LangChain</span></div>
+      </div>
+      <div class="milestone-card" data-depth="0.4">
+        <div class="card-corner tl"></div>
+        <div class="card-corner tr"></div>
+        <div class="card-corner bl"></div>
+        <div class="card-corner br"></div>
+        <div class="milestone-icon">◉</div>
+        <div class="milestone-year">2020</div>
+        <h3 class="milestone-title">Cloud Architect</h3>
+        <p class="milestone-desc">Migrated monolithic systems to microservices on AWS, achieving 99.99% uptime SLA.</p>
+        <div class="milestone-tags"><span>AWS</span><span>Docker</span><span>K8s</span></div>
+      </div>
+      <div class="milestone-card" data-depth="0.35">
+        <div class="card-corner tl"></div>
+        <div class="card-corner tr"></div>
+        <div class="card-corner bl"></div>
+        <div class="card-corner br"></div>
+        <div class="milestone-icon">⬠</div>
+        <div class="milestone-year">2019</div>
+        <h3 class="milestone-title">Open Source</h3>
+        <p class="milestone-desc">Contributed to 30+ OSS projects, maintainer of tools with 8K+ GitHub stars.</p>
+        <div class="milestone-tags"><span>TypeScript</span><span>OSS</span><span>CLI</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- IMPACT IN ACTION -->
+  <section id="projects">
+    <div class="section-header">
+      <span class="section-tag">// projects</span>
+      <h2 class="section-title">IMPACT IN <span class="accent">ACTION</span></h2>
+      <p class="section-sub">Floating project realities in the anti-gravity data space</p>
+    </div>
+    <div class="projects-grid">
+      <div class="project-card glass" id="proj1">
+        <div class="proj-canvas-wrap"><canvas class="proj-canvas" data-index="0"></canvas></div>
+        <div class="proj-content">
+          <div class="proj-tags"><span>Web3</span><span>Solidity</span><span>React</span></div>
+          <h3 class="proj-title accent">Decentralized Marketplace</h3>
+          <p class="proj-desc">A peer-to-peer NFT and digital asset marketplace with zero-fee transactions and on-chain
+            governance. Real-time bidding via WebSockets.</p>
+          <div class="proj-footer">
+            <a href="#" class="proj-link">View Project <span>↗</span></a>
+            <div class="proj-metrics"><span>★ 2.4k</span><span>⑂ 341</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="project-card glass" id="proj2">
+        <div class="proj-canvas-wrap"><canvas class="proj-canvas" data-index="1"></canvas></div>
+        <div class="proj-content">
+          <div class="proj-tags"><span>AI</span><span>Python</span><span>Next.js</span></div>
+          <h3 class="proj-title accent">AI-Powered Search Engine</h3>
+          <p class="proj-desc">Semantic search engine using vector embeddings and transformer models. Indexes 10M+
+            documents with sub-100ms query response time.</p>
+          <div class="proj-footer">
+            <a href="#" class="proj-link">View Project <span>↗</span></a>
+            <div class="proj-metrics"><span>★ 3.1k</span><span>⑂ 512</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="project-card glass" id="proj3">
+        <div class="proj-canvas-wrap"><canvas class="proj-canvas" data-index="2"></canvas></div>
+        <div class="proj-content">
+          <div class="proj-tags"><span>Cloud</span><span>Go</span><span>gRPC</span></div>
+          <h3 class="proj-title accent">Distributed Data Stream</h3>
+          <p class="proj-desc">High-throughput event streaming platform processing 500K events/sec with exactly-once
+            delivery guarantees and replay capability.</p>
+          <div class="proj-footer">
+            <a href="#" class="proj-link">View Project <span>↗</span></a>
+            <div class="proj-metrics"><span>★ 1.8k</span><span>⑂ 228</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="project-card glass" id="proj4">
+        <div class="proj-canvas-wrap"><canvas class="proj-canvas" data-index="3"></canvas></div>
+        <div class="proj-content">
+          <div class="proj-tags"><span>AR/VR</span><span>Three.js</span><span>WebXR</span></div>
+          <h3 class="proj-title accent">Spatial UI Framework</h3>
+          <p class="proj-desc">WebXR-native component library for immersive 3D interfaces. Supports mixed reality
+            overlays with physics-based interaction models.</p>
+          <div class="proj-footer">
+            <a href="#" class="proj-link">View Project <span>↗</span></a>
+            <div class="proj-metrics"><span>★ 4.2k</span><span>⑂ 671</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="contact-inner glass">
+      <span class="section-tag">// contact</span>
+      <h2 class="section-title">LET'S <span class="accent">CONNECT</span></h2>
+      <p class="contact-sub">Have a project in mind? Let's build something extraordinary together in the data space.</p>
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Name</label>
+            <input type="text" id="nameInput" placeholder="Your name" autocomplete="off" />
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" id="emailInput" placeholder="your@email.com" autocomplete="off" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea id="msgInput" rows="4" placeholder="Tell me about your project..."></textarea>
+        </div>
+        <button type="submit" class="btn-primary" id="sendBtn">Send Message <span>›</span></button>
+      </form>
+    </div>
+  </section>
+
+  <!-- SCROLL INDICATOR -->
+  <div class="scroll-indicator" id="scrollIndicator">
+    <span>Scroll to discover</span>
+    <div class="scroll-dot"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
